@@ -1,0 +1,701 @@
+{
+  "mode": "historical_backtest_only",
+  "train_data": "data/YNDX_150101_151231.csv",
+  "validation_data": "data/YNDX_160101_161231.csv",
+  "checkpoint": "trading_outputs/dqn_checkpoint.pt",
+  "bars_count": 10,
+  "episodes": 30,
+  "capital": 10000.0,
+  "max_exposure": 0.1,
+  "commission_pct": 0.1,
+  "seed": 7,
+  "initial_capital": 10000.0,
+  "final_equity": 10044.809291018148,
+  "total_return_pct": 0.44809291018148567,
+  "max_drawdown_pct": 2.5691596456062586,
+  "trade_count": 38,
+  "winning_trades": 29,
+  "win_rate_pct": 76.3157894736842,
+  "trades": [
+    {
+      "entry_bar": 99,
+      "exit_bar": 38219,
+      "entry_price": 1136.5999755859375,
+      "exit_price": 1141.0,
+      "shares": 0.8780608951724456,
+      "entry_notional": 998.003992015968,
+      "gross_pnl": 3.863489375792334,
+      "fees": 1.9998714734077285,
+      "net_pnl": 1.8636179023846056,
+      "return_pct": 0.18673451381893746,
+      "held_bars": 38120
+    },
+    {
+      "entry_bar": 38229,
+      "exit_bar": 38541,
+      "entry_price": 1144.0,
+      "exit_price": 1141.0,
+      "shares": 0.8725436904078544,
+      "entry_notional": 998.1899818265854,
+      "gross_pnl": -2.6176310712235633,
+      "fees": 1.9937623325819471,
+      "net_pnl": -4.61139340380551,
+      "return_pct": -0.46197552447552453,
+      "held_bars": 312
+    },
+    {
+      "entry_bar": 38550,
+      "exit_bar": 38605,
+      "entry_price": 1130.0,
+      "exit_price": 1136.5,
+      "shares": 0.8829466928531063,
+      "entry_notional": 997.7297629240102,
+      "gross_pnl": 5.739153503545191,
+      "fees": 2.0011986793515657,
+      "net_pnl": 3.7379548241936256,
+      "return_pct": 0.37464601769911504,
+      "held_bars": 55
+    },
+    {
+      "entry_bar": 38632,
+      "exit_bar": 38644,
+      "entry_price": 1140.0,
+      "exit_price": 1147.0,
+      "shares": 0.8755287827260195,
+      "entry_notional": 998.1028123076622,
+      "gross_pnl": 6.128701479082137,
+      "fees": 2.002334326094407,
+      "net_pnl": 4.12636715298773,
+      "return_pct": 0.41342105263157897,
+      "held_bars": 12
+    },
+    {
+      "entry_bar": 38668,
+      "exit_bar": 39063,
+      "entry_price": 1150.0,
+      "exit_price": 1160.0,
+      "shares": 0.86827358730155,
+      "entry_notional": 998.5146253967825,
+      "gross_pnl": 8.6827358730155,
+      "fees": 2.0057119866665807,
+      "net_pnl": 6.67702388634892,
+      "return_pct": 0.6686956521739131,
+      "held_bars": 395
+    },
+    {
+      "entry_bar": 39065,
+      "exit_bar": 39102,
+      "entry_price": 1161.0,
+      "exit_price": 1175.0,
+      "shares": 0.8606210120982936,
+      "entry_notional": 999.1809950461188,
+      "gross_pnl": 12.048694169376109,
+      "fees": 2.010410684261614,
+      "net_pnl": 10.038283485114494,
+      "return_pct": 1.0046511627906975,
+      "held_bars": 37
+    },
+    {
+      "entry_bar": 39135,
+      "exit_bar": 39216,
+      "entry_price": 1168.0,
+      "exit_price": 1183.5,
+      "shares": 0.8563209073161232,
+      "entry_notional": 1000.1828197452319,
+      "gross_pnl": 13.272974063399909,
+      "fees": 2.013638613553864,
+      "net_pnl": 11.259335449846045,
+      "return_pct": 1.1257277397260272,
+      "held_bars": 81
+    },
+    {
+      "entry_bar": 39227,
+      "exit_bar": 39581,
+      "entry_price": 1176.5,
+      "exit_price": 1185.0,
+      "shares": 0.8510892527988706,
+      "entry_notional": 1001.3065059178713,
+      "gross_pnl": 7.2342586487904,
+      "fees": 2.009847270484533,
+      "net_pnl": 5.2244113783058665,
+      "return_pct": 0.5217594560135995,
+      "held_bars": 354
+    },
+    {
+      "entry_bar": 39590,
+      "exit_bar": 39679,
+      "entry_price": 1198.0,
+      "exit_price": 1209.5,
+      "shares": 0.8362503374449244,
+      "entry_notional": 1001.8279042590194,
+      "gross_pnl": 9.61687888061663,
+      "fees": 2.0132726873986555,
+      "net_pnl": 7.603606193217974,
+      "return_pct": 0.7589732888146911,
+      "held_bars": 89
+    },
+    {
+      "entry_bar": 39680,
+      "exit_bar": 40003,
+      "entry_price": 1209.5,
+      "exit_price": 1199.5,
+      "shares": 0.8289266202500821,
+      "entry_notional": 1002.5867471924744,
+      "gross_pnl": -8.289266202500821,
+      "fees": 1.996884228182448,
+      "net_pnl": -10.28615043068327,
+      "return_pct": -1.025961140967342,
+      "held_bars": 323
+    },
+    {
+      "entry_bar": 40014,
+      "exit_bar": 40624,
+      "entry_price": 1204.0,
+      "exit_price": 1217.5,
+      "shares": 0.8318606189977115,
+      "entry_notional": 1001.5601852732447,
+      "gross_pnl": 11.230118356469104,
+      "fees": 2.0143504889029584,
+      "net_pnl": 9.215767867566147,
+      "return_pct": 0.920141196013289,
+      "held_bars": 610
+    },
+    {
+      "entry_bar": 40626,
+      "exit_bar": 41981,
+      "entry_price": 1217.0,
+      "exit_price": 1227.0,
+      "shares": 0.8237304211876557,
+      "entry_notional": 1002.479922585377,
+      "gross_pnl": 8.237304211876557,
+      "fees": 2.0131971493826306,
+      "net_pnl": 6.2241070624939265,
+      "return_pct": 0.6208709942481512,
+      "held_bars": 1355
+    },
+    {
+      "entry_bar": 41990,
+      "exit_bar": 41994,
+      "entry_price": 1235.0,
+      "exit_price": 1254.0,
+      "shares": 0.8122276040120547,
+      "entry_notional": 1003.1010909548876,
+      "gross_pnl": 15.43232447622904,
+      "fees": 2.0216345063860044,
+      "net_pnl": 13.410689969843036,
+      "return_pct": 1.3369230769230769,
+      "held_bars": 4
+    },
+    {
+      "entry_bar": 41995,
+      "exit_bar": 42065,
+      "entry_price": 1251.5,
+      "exit_price": 1253.5,
+      "shares": 0.8025884803575283,
+      "entry_notional": 1004.4394831674466,
+      "gross_pnl": 1.6051769607150566,
+      "fees": 2.010484143295608,
+      "net_pnl": -0.40530718258055165,
+      "return_pct": -0.04035157810627246,
+      "held_bars": 70
+    },
+    {
+      "entry_bar": 42067,
+      "exit_bar": 42078,
+      "entry_price": 1265.0,
+      "exit_price": 1254.5,
+      "shares": 0.7939913307105342,
+      "entry_notional": 1004.3990333488257,
+      "gross_pnl": -8.33690897246061,
+      "fees": 2.0004611577251907,
+      "net_pnl": -10.3373701301858,
+      "return_pct": -1.029209486166008,
+      "held_bars": 11
+    },
+    {
+      "entry_bar": 42079,
+      "exit_bar": 42115,
+      "entry_price": 1254.5,
+      "exit_price": 1269.5,
+      "shares": 0.7998145553472606,
+      "entry_notional": 1003.3673596831385,
+      "gross_pnl": 11.99721833020891,
+      "fees": 2.0187319376964856,
+      "net_pnl": 9.978486392512423,
+      "return_pct": 0.9944998007174172,
+      "held_bars": 36
+    },
+    {
+      "entry_bar": 42123,
+      "exit_bar": 42156,
+      "entry_price": 1266.0,
+      "exit_price": 1266.0,
+      "shares": 0.7933358740983718,
+      "entry_notional": 1004.3632166085388,
+      "gross_pnl": 0.0,
+      "fees": 2.0087264332170776,
+      "net_pnl": -2.0087264332170776,
+      "return_pct": -0.2,
+      "held_bars": 33
+    },
+    {
+      "entry_bar": 42157,
+      "exit_bar": 42162,
+      "entry_price": 1260.5,
+      "exit_price": 1264.5,
+      "shares": 0.7966384330889463,
+      "entry_notional": 1004.1627449086169,
+      "gross_pnl": 3.1865537323557853,
+      "fees": 2.0115120435495895,
+      "net_pnl": 1.1750416888061959,
+      "return_pct": 0.1170170567235224,
+      "held_bars": 5
+    },
+    {
+      "entry_bar": 42164,
+      "exit_bar": 42183,
+      "entry_price": 1263.0,
+      "exit_price": 1264.0,
+      "shares": 0.7951544058101648,
+      "entry_notional": 1004.2800145382382,
+      "gross_pnl": 0.7951544058101648,
+      "fees": 2.0093551834822865,
+      "net_pnl": -1.2142007776721218,
+      "return_pct": -0.12090261282660333,
+      "held_bars": 19
+    },
+    {
+      "entry_bar": 42189,
+      "exit_bar": 42243,
+      "entry_price": 1259.5,
+      "exit_price": 1277.5,
+      "shares": 0.7972678339149787,
+      "entry_notional": 1004.1588368159157,
+      "gross_pnl": 14.350821010469616,
+      "fees": 2.022668494642301,
+      "net_pnl": 12.328152515827316,
+      "return_pct": 1.2277094084954348,
+      "held_bars": 54
+    },
+    {
+      "entry_bar": 42244,
+      "exit_bar": 42293,
+      "entry_price": 1282.0,
+      "exit_price": 1303.5,
+      "shares": 0.7842349386571088,
+      "entry_notional": 1005.3891913584134,
+      "gross_pnl": 16.861051181127838,
+      "fees": 2.0276394338979546,
+      "net_pnl": 14.833411747229883,
+      "return_pct": 1.475390015600624,
+      "held_bars": 49
+    },
+    {
+      "entry_bar": 42294,
+      "exit_bar": 42775,
+      "entry_price": 1296.5,
+      "exit_price": 1306.5,
+      "shares": 0.7766059172944917,
+      "entry_notional": 1006.8695717723085,
+      "gross_pnl": 7.766059172944917,
+      "fees": 2.021505202717562,
+      "net_pnl": 5.744553970227355,
+      "return_pct": 0.5705360586193597,
+      "held_bars": 481
+    },
+    {
+      "entry_bar": 42797,
+      "exit_bar": 42841,
+      "entry_price": 1307.0,
+      "exit_price": 1365.0,
+      "shares": 0.7708055704298182,
+      "entry_notional": 1007.4428805517724,
+      "gross_pnl": 44.70672308492946,
+      "fees": 2.0595924841884745,
+      "net_pnl": 42.64713060074098,
+      "return_pct": 4.233205814843152,
+      "held_bars": 44
+    },
+    {
+      "entry_bar": 42842,
+      "exit_bar": 52633,
+      "entry_price": 1345.0,
+      "exit_price": 1351.5,
+      "shares": 0.7521926254353376,
+      "entry_notional": 1011.699081210529,
+      "gross_pnl": 4.8892520653296945,
+      "fees": 2.028287414486388,
+      "net_pnl": 2.8609646508433064,
+      "return_pct": 0.28278810408921934,
+      "held_bars": 9791
+    },
+    {
+      "entry_bar": 52635,
+      "exit_bar": 52747,
+      "entry_price": 1360.0,
+      "exit_price": 1390.5,
+      "shares": 0.744106328400577,
+      "entry_notional": 1011.9846066247848,
+      "gross_pnl": 22.6952430162176,
+      "fees": 2.046664456265787,
+      "net_pnl": 20.64857855995181,
+      "return_pct": 2.040404411764706,
+      "held_bars": 112
+    },
+    {
+      "entry_bar": 52748,
+      "exit_bar": 54315,
+      "entry_price": 1384.5,
+      "exit_price": 1390.0,
+      "shares": 0.7324271166543975,
+      "entry_notional": 1014.0453430080134,
+      "gross_pnl": 4.028349141599186,
+      "fees": 2.032119035157626,
+      "net_pnl": 1.9962301064415602,
+      "return_pct": 0.19685807150595877,
+      "held_bars": 1567
+    },
+    {
+      "entry_bar": 54316,
+      "exit_bar": 54471,
+      "entry_price": 1387.0,
+      "exit_price": 1400.0,
+      "shares": 0.7312505894517193,
+      "entry_notional": 1014.2445675695346,
+      "gross_pnl": 9.50625766287235,
+      "fees": 2.0379953928019416,
+      "net_pnl": 7.468262270070409,
+      "return_pct": 0.73633741888969,
+      "held_bars": 155
+    },
+    {
+      "entry_bar": 54472,
+      "exit_bar": 54579,
+      "entry_price": 1398.0,
+      "exit_price": 1415.0,
+      "shares": 0.7260299736233404,
+      "entry_notional": 1014.9899031254299,
+      "gross_pnl": 12.342509551596788,
+      "fees": 2.0423223158024566,
+      "net_pnl": 10.300187235794331,
+      "return_pct": 1.0148068669527897,
+      "held_bars": 107
+    },
+    {
+      "entry_bar": 54580,
+      "exit_bar": 55083,
+      "entry_price": 1415.0,
+      "exit_price": 1425.0,
+      "shares": 0.7180338275077126,
+      "entry_notional": 1016.0178659234134,
+      "gross_pnl": 7.180338275077126,
+      "fees": 2.0392160701219035,
+      "net_pnl": 5.141122204955223,
+      "return_pct": 0.5060070671378092,
+      "held_bars": 503
+    },
+    {
+      "entry_bar": 55085,
+      "exit_bar": 55804,
+      "entry_price": 1420.0,
+      "exit_price": 1440.5,
+      "shares": 0.7158668675857831,
+      "entry_notional": 1016.530951971812,
+      "gross_pnl": 14.675270785508554,
+      "fees": 2.0477371747291326,
+      "net_pnl": 12.627533610779421,
+      "return_pct": 1.242218309859155,
+      "held_bars": 719
+    },
+    {
+      "entry_bar": 55844,
+      "exit_bar": 55937,
+      "entry_price": 1449.5,
+      "exit_price": 1475.0,
+      "shares": 0.702167081660641,
+      "entry_notional": 1017.7911848670992,
+      "gross_pnl": 17.905260582346347,
+      "fees": 2.053487630316545,
+      "net_pnl": 15.851772952029803,
+      "return_pct": 1.557468092445671,
+      "held_bars": 93
+    },
+    {
+      "entry_bar": 55963,
+      "exit_bar": 55965,
+      "entry_price": 1459.0,
+      "exit_price": 1456.0,
+      "shares": 0.6986793681533687,
+      "entry_notional": 1019.3731981357649,
+      "gross_pnl": -2.0960381044601064,
+      "fees": 2.03665035816707,
+      "net_pnl": -4.1326884626271765,
+      "return_pct": -0.4054146675805347,
+      "held_bars": 2
+    },
+    {
+      "entry_bar": 56220,
+      "exit_bar": 56322,
+      "entry_price": 1460.0,
+      "exit_price": 1475.5,
+      "shares": 0.697918324779054,
+      "entry_notional": 1018.960754177419,
+      "gross_pnl": 10.817734034075338,
+      "fees": 2.0487392423889133,
+      "net_pnl": 8.768994791686424,
+      "return_pct": 0.8605821917808218,
+      "held_bars": 102
+    },
+    {
+      "entry_bar": 56324,
+      "exit_bar": 73781,
+      "entry_price": 1471.5,
+      "exit_price": 1466.0,
+      "shares": 0.6930587178785089,
+      "entry_notional": 1019.8359033582259,
+      "gross_pnl": -3.811822948331799,
+      "fees": 2.0358599837681197,
+      "net_pnl": -5.847682932099919,
+      "return_pct": -0.5733944954128439,
+      "held_bars": 17457
+    },
+    {
+      "entry_bar": 73783,
+      "exit_bar": 73841,
+      "entry_price": 1481.5,
+      "exit_price": 1515.0,
+      "shares": 0.6879867041965562,
+      "entry_notional": 1019.2523022671979,
+      "gross_pnl": 23.04755459058463,
+      "fees": 2.0615521591249806,
+      "net_pnl": 20.986002431459653,
+      "return_pct": 2.0589605129935875,
+      "held_bars": 58
+    },
+    {
+      "entry_bar": 73842,
+      "exit_bar": 73907,
+      "entry_price": 1515.0,
+      "exit_price": 1520.5,
+      "shares": 0.6741562466584181,
+      "entry_notional": 1021.3467136875034,
+      "gross_pnl": 3.7078593566212996,
+      "fees": 2.046401286731628,
+      "net_pnl": 1.6614580698896715,
+      "return_pct": 0.16267326732673268,
+      "held_bars": 65
+    },
+    {
+      "entry_bar": 73909,
+      "exit_bar": 73991,
+      "entry_price": 1527.0,
+      "exit_price": 1535.0,
+      "shares": 0.668966946867148,
+      "entry_notional": 1021.512527866135,
+      "gross_pnl": 5.351735574937184,
+      "fees": 2.048376791307207,
+      "net_pnl": 3.3033587836299767,
+      "return_pct": 0.3233791748526523,
+      "held_bars": 82
+    },
+    {
+      "entry_bar": 73992,
+      "exit_bar": 131541,
+      "entry_price": 1536.5,
+      "exit_price": 1247.5,
+      "shares": 0.6650453656957028,
+      "entry_notional": 1021.8422043914475,
+      "gross_pnl": -192.19811068605813,
+      "fees": 1.8514862980968367,
+      "net_pnl": -194.04959698415496,
+      "return_pct": -18.99017246989912,
+      "held_bars": 57549
+    }
+  ],
+  "training_history": [
+    {
+      "episode": 1.0,
+      "reward": -16.69063932596934,
+      "mean_loss": 0.002515695797748762,
+      "epsilon": 0.9683312715671594
+    },
+    {
+      "episode": 2.0,
+      "reward": -14.901571004155869,
+      "mean_loss": 0.0020041269090143032,
+      "epsilon": 0.9366625431343186
+    },
+    {
+      "episode": 3.0,
+      "reward": -13.891596387263778,
+      "mean_loss": 0.0020204048747700654,
+      "epsilon": 0.904993814701478
+    },
+    {
+      "episode": 4.0,
+      "reward": -19.818156195447305,
+      "mean_loss": 0.0033865014764273837,
+      "epsilon": 0.8733250862686373
+    },
+    {
+      "episode": 5.0,
+      "reward": -17.797121877738398,
+      "mean_loss": 0.004329161979342189,
+      "epsilon": 0.8416563578357966
+    },
+    {
+      "episode": 6.0,
+      "reward": -10.595580620808798,
+      "mean_loss": 0.004231081376531165,
+      "epsilon": 0.809987629402956
+    },
+    {
+      "episode": 7.0,
+      "reward": -13.292155900335084,
+      "mean_loss": 0.0042139946834822695,
+      "epsilon": 0.7783189009701152
+    },
+    {
+      "episode": 8.0,
+      "reward": -14.862859964498966,
+      "mean_loss": 0.004664433183734218,
+      "epsilon": 0.7466501725372745
+    },
+    {
+      "episode": 9.0,
+      "reward": -14.898556631170877,
+      "mean_loss": 0.005231917579294532,
+      "epsilon": 0.714981444104434
+    },
+    {
+      "episode": 10.0,
+      "reward": -16.263191073172088,
+      "mean_loss": 0.005783030341490303,
+      "epsilon": 0.6833127156715932
+    },
+    {
+      "episode": 11.0,
+      "reward": -10.436853103175066,
+      "mean_loss": 0.005817233354264317,
+      "epsilon": 0.6516439872387525
+    },
+    {
+      "episode": 12.0,
+      "reward": -11.132891962359794,
+      "mean_loss": 0.005063306657120847,
+      "epsilon": 0.6199752588059119
+    },
+    {
+      "episode": 13.0,
+      "reward": -10.569216192228097,
+      "mean_loss": 0.004581777061730463,
+      "epsilon": 0.5883065303730712
+    },
+    {
+      "episode": 14.0,
+      "reward": -11.881289737402543,
+      "mean_loss": 0.004662505707983655,
+      "epsilon": 0.5566378019402305
+    },
+    {
+      "episode": 15.0,
+      "reward": -11.531939605779883,
+      "mean_loss": 0.004446030221515684,
+      "epsilon": 0.5249690735073897
+    },
+    {
+      "episode": 16.0,
+      "reward": -13.931590543527241,
+      "mean_loss": 0.005320983414776492,
+      "epsilon": 0.4933003450745491
+    },
+    {
+      "episode": 17.0,
+      "reward": -10.493415055993614,
+      "mean_loss": 0.005316994659324337,
+      "epsilon": 0.4616316166417085
+    },
+    {
+      "episode": 18.0,
+      "reward": -5.413036891486151,
+      "mean_loss": 0.00528902172754897,
+      "epsilon": 0.42996288820886785
+    },
+    {
+      "episode": 19.0,
+      "reward": -9.730104459761991,
+      "mean_loss": 0.005391256864186289,
+      "epsilon": 0.3982941597760271
+    },
+    {
+      "episode": 20.0,
+      "reward": -9.775861896287362,
+      "mean_loss": 0.005218165622181914,
+      "epsilon": 0.3666254313431865
+    },
+    {
+      "episode": 21.0,
+      "reward": -8.822381812370987,
+      "mean_loss": 0.005189924097294352,
+      "epsilon": 0.33495670291034574
+    },
+    {
+      "episode": 22.0,
+      "reward": -6.232555457995282,
+      "mean_loss": 0.005216403630811328,
+      "epsilon": 0.3032879744775051
+    },
+    {
+      "episode": 23.0,
+      "reward": -6.242797754987556,
+      "mean_loss": 0.005032073148413474,
+      "epsilon": 0.27161924604466436
+    },
+    {
+      "episode": 24.0,
+      "reward": -5.84504545704524,
+      "mean_loss": 0.005078962036350276,
+      "epsilon": 0.23995051761182373
+    },
+    {
+      "episode": 25.0,
+      "reward": -3.6529409908029087,
+      "mean_loss": 0.005638025849521,
+      "epsilon": 0.208281789178983
+    },
+    {
+      "episode": 26.0,
+      "reward": -3.7436730616900102,
+      "mean_loss": 0.005105648080302672,
+      "epsilon": 0.17661306074614236
+    },
+    {
+      "episode": 27.0,
+      "reward": -5.2648448072667495,
+      "mean_loss": 0.005784460226891497,
+      "epsilon": 0.14494433231330162
+    },
+    {
+      "episode": 28.0,
+      "reward": -2.473658391151665,
+      "mean_loss": 0.005742199248629731,
+      "epsilon": 0.11327560388046098
+    },
+    {
+      "episode": 29.0,
+      "reward": -2.655342186151343,
+      "mean_loss": 0.0049882132925631595,
+      "epsilon": 0.08160687544762035
+    },
+    {
+      "episode": 30.0,
+      "reward": -4.187933696787435,
+      "mean_loss": 0.00491985108760673,
+      "epsilon": 0.050000000000000044
+    }
+  ],
+  "plots": {
+    "training_curves": "trading_outputs/training_curves.png",
+    "backtest_equity": "trading_outputs/backtest_equity.png"
+  }
+}
